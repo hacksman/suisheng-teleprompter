@@ -1,0 +1,4 @@
+interface:
+  display_name: "送到随声提词"
+  short_description: "把当前对话的口播稿或字幕文件直接送到本机的随声提词窗口"
+  default_prompt: "使用 $send-to-teleprompter 把刚才定稿的内容送到随声提词。"
