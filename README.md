@@ -1,8 +1,8 @@
 # 随声提词
 
-跟着你说话自动翻行的 macOS 口播提词器。普通话在本机识别，不上传，不录音。
+简体中文 | [English](README.en.md)
 
-A floating macOS teleprompter that follows your Mandarin speech, fully on-device.
+跟着你说话自动翻行的 macOS 口播提词器。普通话在本机识别，不上传，不录音。
 
 ![随声提词：读过的字变绿，停顿时稿子会等你](docs/screenshot.png)
 
